@@ -1,0 +1,22 @@
+4 3 3
+An
+1100
+Binh
+1100
+Cuong
+1155
+Dung
+990
+Em
+528
+Fung
+660
+Giang
+550
+Hieu
+891
+Khanh
+550
+Linh
+726
+8250
